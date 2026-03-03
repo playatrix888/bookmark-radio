@@ -1,0 +1,13 @@
+# Example URLs file for Bookmark Radio
+# Add your article URLs here (one per line)
+
+# Example tech news
+# https://techcrunch.com/2024/01/15/example-article
+# https://www.theverge.com/2024/1/15/example-article
+
+# Example science articles
+# https://www.nature.com/articles/example
+# https://science.org/content/article/example
+
+# Example blog posts
+# https://blog.example.com/post

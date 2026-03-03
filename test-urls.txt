@@ -1,0 +1,3 @@
+# Test URLs for Bookmark Radio
+https://example.com
+https://www.wikipedia.org/
